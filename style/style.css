@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    
+    background: #ffecf2;
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(255,182,193,0.5) 0, transparent 50%), 
+        radial-gradient(at 50% 0%, rgba(255,105,180,0.3) 0, transparent 50%), 
+        radial-gradient(at 100% 0%, rgba(255,192,203,0.5) 0, transparent 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 2.5rem;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(255, 105, 180, 0.15);
+    width: 90%;
+    max-width: 400px;
+}
+
+h2 {
+    color: #ff4d94;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+label {
+    font-size: 0.85rem;
+    color: #c71585;
+    margin-bottom: 6px;
+    display: block;
+    margin-left: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 182, 193, 0.5);
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    outline: none;
+    transition: 0.4s;
+    color: #8b004d;
+}
+
+input:focus {
+    background: white;
+    border-color: #ff80ab;
+    box-shadow: 0 0 15px rgba(255, 128, 171, 0.4);
+}
+
+button {
+    background: linear-gradient(135deg, #ff80ab 0%, #ff4081 100%);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 64, 129, 0.2);
+    margin-top: 10px;
+}
+
+button:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+#resultado {
+    margin-top: 2rem;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in;
+}
+
+
+#out-lucro {
+    font-size: 2rem;
+    display: block;
+    margin-top: 5px;
+}
+
+.hidden {
+    display: none;
+}
